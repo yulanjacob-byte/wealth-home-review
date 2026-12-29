@@ -796,7 +796,7 @@
 
           <details class="version-details" id="versionDetails">
             <summary>版本与来源详情<span>需要核对版本时展开</span></summary>
-            <p class="tool-version-note" style="color:var(--muted);font-size:12px;line-height:1.6;margin:0 0 14px">评审工具版本：v0.21。仅代表评审页面版本，不代表需求版本；各模块需求来源见下表。</p>
+            <p class="tool-version-note" style="color:var(--muted);font-size:12px;line-height:1.6;margin:0 0 14px">评审工具版本：v0.22。仅代表评审页面版本，不代表需求版本；各模块需求来源见下表。</p>
             <div class="version-table-wrap">
             <table>
               <thead><tr><th>模块</th><th>需求引用原型</th><th>模块候选原型</th><th>需求来源</th><th>当前状态</th></tr></thead>
@@ -837,7 +837,7 @@
             <div class="prototype-stage">
               <div class="phone-wrap">
                 <div class="phone-frame">
-                  <iframe id="m04Preview" data-src="../wealth-home-business-consensus-interactive-v4.4.html?review-center=m04&amp;review-state=normal&amp;review-ui=20261229-d058-v90" title="热点机会模块聚焦高保真原型"></iframe>
+                  <iframe id="m04Preview" data-src="../wealth-home-business-consensus-interactive-v4.4.html?review-center=m04&amp;review-state=normal&amp;review-ui=20261229-d059-r1" title="热点机会模块聚焦高保真原型"></iframe>
                 </div>
               </div>
             </div>
@@ -866,7 +866,7 @@
         <div class="global-layout">
           <div class="global-preview">
             <div class="global-preview-head"><strong id="g01LoadStatus" role="status">完整首页 · 正在加载…</strong><button type="button" id="g01Reset">恢复首页</button></div>
-            <iframe id="g01Preview" title="理财首页最新完整交互原型" data-src="../wealth-home-interactive-ui-20261229.html?review-center=g01&amp;rev=20261229-d058"></iframe>
+            <iframe id="g01Preview" title="理财首页最新完整交互原型" data-src="../wealth-home-interactive-ui-20261229.html?review-center=g01&amp;rev=20261229-d059-r1"></iframe>
           </div>
           <article class="global-reading" aria-label="全局页面框架说明">
             <div class="global-version">完整交互整合版 · 2026.12.29<br>框架已确认 · 各模块需求分别评审</div>
@@ -1157,7 +1157,7 @@
       m04ScenarioRun.hidden = !refresh && !returning;
       m04ScenarioRun.textContent = refresh ? "模拟刷新" : "模拟从详情返回";
       m04ScenarioHint.textContent = refresh ? "先滚动列表或展开解读，再模拟刷新，观察位置与内容。" : returning ? "先点击板块行情或基金行，再模拟返回，查看原分类与位置。" : state.startsWith("target-") ? "点击底部热点条，等待目标分类更新。" : state==="detail-failed" ? "分别点击行情区和基金行，查看失败反馈。" : state==="watch-failed" ? "尝试添加和取消自选，查看图标状态。" : state==="fund-states" ? "查看市场主线，再切换到短期热点。" : "";
-      const source = `../wealth-home-business-consensus-interactive-v4.4.html?review-center=m04&review-state=${state}&review-ui=20261229-d058-v90`;
+      const source = `../wealth-home-business-consensus-interactive-v4.4.html?review-center=m04&review-state=${state}&review-ui=20261229-d059-r1`;
       previewFrame.dataset.src = source;
       if (reload) previewFrame.src = source;
       const url = new URL(location.href); url.searchParams.set("m04-state", state); history.replaceState(null,"",url);

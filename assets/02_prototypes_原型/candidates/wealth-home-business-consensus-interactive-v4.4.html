@@ -9787,12 +9787,11 @@
       color:var(--CS2);
     }
 .m04-watch-button {
-      width:68px;height:72px;flex:0 0 68px;padding:0;display:inline-flex;align-items:center;
-      justify-content:center;border:0;color:var(--CT4);background:transparent;cursor:pointer
+      width:72px;height:88px;flex:0 0 72px;padding:0;display:inline-flex;align-items:center;
+      justify-content:center;border:0;color:var(--CI3);background:transparent;cursor:pointer
     }
-    .m04-watch-button i {display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;color:inherit;font-size:24px;line-height:1}
-    .m04-watch-button:not(.is-active) i {border:2px solid currentColor;border-radius:6px}
-    .m04-watch-button.is-active i {color:var(--CP0);font-size:32px}
+    .m04-watch-button i {display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;color:inherit;font-size:36px;line-height:36px}
+    .m04-watch-button[aria-pressed="true"] i {color:var(--CP0)}
     .m04-fund-row .m04-fund-link {cursor:pointer}
     .m04-fund-row .m04-fund-name-cell {gap:0}
     .m04-state-card {
@@ -10081,6 +10080,47 @@
 <style id="release-scope-m05-20260911">
 /* WHV4-D042: release scope only; historical markup remains for traceability. */
 [data-tab="goal"], [data-panel="goal"], [data-newbie-tab="goal"] { display:none !important; }
+</style>
+<style id="d059-alignment">
+/* WHV4-D059: same 750px layout as G01 #mainTabs and #hotNav. */
+body .tab-module .main-tabs,body .tab-module.is-tabs-stuck .main-tabs {
+  display:flex;height:92px;padding:16px 24px;border:0;border-radius:0;background:var(--CB2);
+}
+body .tab-module.is-tabs-stuck .main-tabs::before {content:none}
+.tab-module .main-tabs .main-tab {height:60px;padding:0;justify-content:flex-start;line-height:52px}
+.tab-module .main-tabs .main-tab[hidden] {display:none}
+.tab-module .main-tabs .main-tab-title {font-size:32px;line-height:52px;font-weight:400;color:var(--CT3)}
+.tab-module .main-tabs .main-tab.is-active .main-tab-title {font-size:36px;line-height:52px;font-weight:500;color:var(--CT1)}
+.tab-module .main-tabs .main-tab i {margin-top:2px;flex:none;width:24px;height:6px;border-radius:10px}
+.tab-module .m04-shell {border:0;background:var(--CB2)}
+.tab-module .m04-shell .theme-subtabs {height:88px;padding:16px 24px;margin:0;background:var(--CB1);border-radius:16px;border:0}
+.tab-module .m04-shell .theme-subtab {height:56px;margin:0;padding:0 0 8px;font-size:32px;line-height:48px;color:var(--CT3)}
+.tab-module .m04-shell .theme-subtab.is-active {color:var(--CT1);font-weight:500}
+.tab-module .m04-shell .theme-subtab::after {width:24px;height:6px;border-radius:10px;background:var(--CP0)}
+.m04-market-head .m04-expand-icon {color:var(--CI3);font-size:28px;line-height:28px}
+.icon-jiazixuan::before {content:"\e62d"}
+.icon-tiaozhuangengduo-juzhongduiqi::before {content:"\e60e"}
+
+/* D059: GJ icon outlines from iconfont.woff2 */
+@supports ((mask-image: none) or (-webkit-mask-image: none)) {
+.m04-watch-button .icon-jiazixuan::before{--wh-glyph:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201024%201024%22%3E%3Cpath%20transform%3D%22translate%280%20896%29%20scale%281%20-1%29%22%20d%3D%22M512%20561Q525%20561%20534.5%20551.5Q544%20542%20544%20529V416H657Q670%20416%20679.5%20406.5Q689%20397%20689.0%20384.0Q689%20371%20679.5%20361.5Q670%20352%20657%20352H544V239Q544%20226%20534.5%20216.5Q525%20207%20512.0%20207.0Q499%20207%20489.5%20216.5Q480%20226%20480%20239V352H367Q354%20352%20344.5%20361.5Q335%20371%20335.0%20384.0Q335%20397%20344.5%20406.5Q354%20416%20367%20416H480V529Q480%20542%20489.5%20551.5Q499%20561%20512%20561ZM747%20779Q790%20779%20827.0%20757.5Q864%20736%20885.5%20699.0Q907%20662%20907%20619V149Q907%20106%20885.5%2069.0Q864%2032%20827.0%2010.5Q790%20-11%20747%20-11H277Q246%20-11%20216.5%201.5Q187%2014%20164.5%2036.5Q142%2059%20129.5%2088.5Q117%20118%20117%20149V619Q117%20662%20138.5%20699.0Q160%20736%20197.0%20757.5Q234%20779%20277%20779ZM277%20715Q238%20715%20209.5%20686.5Q181%20658%20181%20619V149Q181%20130%20188.5%20112.5Q196%2095%20209.5%2081.5Q223%2068%20240.5%2060.5Q258%2053%20277%2053H747Q786%2053%20814.5%2081.5Q843%20110%20843%20149V619Q843%20658%20814.5%20686.5Q786%20715%20747%20715Z%22%2F%3E%3C%2Fsvg%3E")}
+.m04-watch-button .icon-shanchuzixuan::before{--wh-glyph:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201024%201024%22%3E%3Cpath%20transform%3D%22translate%280%20896%29%20scale%281%20-1%29%22%20d%3D%22M657%20416Q670%20416%20679.5%20406.5Q689%20397%20689.0%20384.0Q689%20371%20679.5%20361.5Q670%20352%20657%20352H367Q354%20352%20344.5%20361.5Q335%20371%20335.0%20384.0Q335%20397%20344.5%20406.5Q354%20416%20367%20416ZM747%20779Q790%20779%20827.0%20757.5Q864%20736%20885.5%20699.0Q907%20662%20907%20619V149Q907%20106%20885.5%2069.0Q864%2032%20827.0%2010.5Q790%20-11%20747%20-11H277Q246%20-11%20216.5%201.5Q187%2014%20164.5%2036.5Q142%2059%20129.5%2088.5Q117%20118%20117%20149V619Q117%20662%20138.5%20699.0Q160%20736%20197.0%20757.5Q234%20779%20277%20779ZM277%20715Q238%20715%20209.5%20686.5Q181%20658%20181%20619V149Q181%20130%20188.5%20112.5Q196%2095%20209.5%2081.5Q223%2068%20240.5%2060.5Q258%2053%20277%2053H747Q786%2053%20814.5%2081.5Q843%20110%20843%20149V619Q843%20658%20814.5%20686.5Q786%20715%20747%20715Z%22%2F%3E%3C%2Fsvg%3E")}
+.m04-market-head .icon-tiaozhuangengduo-juzhongduiqi::before,.bottom-hotspot-action .icon-tiaozhuangengduo-juzhongduiqi::before{--wh-glyph:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201024%201024%22%3E%3Cpath%20transform%3D%22translate%280%20896%29%20scale%281%20-1%29%22%20d%3D%22M382%2034Q370%2022%20352.5%2022.0Q335%2022%20322.5%2034.5Q310%2047%20310.0%2064.5Q310%2082%20322%2094L612%20384L322%20674Q310%20686%20310.0%20703.5Q310%20721%20322.5%20733.5Q335%20746%20352.5%20746.0Q370%20746%20382%20734L702%20414Q715%20402%20715.0%20384.0Q715%20366%20702%20354Z%22%2F%3E%3C%2Fsvg%3E")}
+#phone .icon-xiaoxi::before,.iconfont.icon-xiaoxi::before{--wh-glyph:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201024%201024%22%3E%3Cpath%20transform%3D%22translate%280%20896%29%20scale%281%20-1%29%22%20d%3D%22M821%20757Q845%20757%20866.5%20748.0Q888%20739%20904.5%20722.5Q921%20706%20930.0%20684.5Q939%20663%20939%20640V128Q939%20105%20930.0%2083.5Q921%2062%20904.5%2045.5Q888%2029%20866.5%2020.0Q845%2011%20821%2011H203Q179%2011%20157.5%2020.0Q136%2029%20119.5%2045.5Q103%2062%2094.0%2083.5Q85%20105%2085%20128V640Q85%20663%2094.0%20684.5Q103%20706%20119.5%20722.5Q136%20739%20157.5%20748.0Q179%20757%20203%20757ZM549%20311Q533%20296%20512.0%20296.0Q491%20296%20475%20311L149%20620V128Q149%20106%20165.0%2090.5Q181%2075%20203%2075H821Q843%2075%20859.0%2090.5Q875%20106%20875%20128V620ZM203%20693Q187%20693%20174%20685L512%20364L850%20685Q837%20693%20821%20693Z%22%2F%3E%3C%2Fsvg%3E")}
+#phone .icon-sousuo::before,.iconfont.icon-sousuo::before{--wh-glyph:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201024%201024%22%3E%3Cpath%20transform%3D%22translate%280%20896%29%20scale%281%20-1%29%22%20d%3D%22M213%20696Q286%20766%20383%20789Q478%20812%20572%20787Q668%20761%20740%20690L746%20683Q812%20614%20837%20522Q861%20434%20841.5%20342.5Q822%20251%20761%20179L882%2059Q890%2049%20890.0%2036.5Q890%2024%20881.0%2014.5Q872%205%20859.0%205.0Q846%205%20836%2014L716%20134Q644%2073%20553.0%2054.0Q462%2035%20373%2059Q282%2084%20213%20149L206%20156Q134%20229%20108%20327Q83%20423%20108%20519Q134%20617%20206%20690ZM694%20644Q634%20704%20552%20726Q473%20747%20394%20726Q312%20704%20251.5%20644.0Q191%20584%20170%20502Q149%20423%20170%20343Q191%20262%20251.5%20201.5Q312%20141%20394%20120Q473%2099%20552%20120Q634%20141%20694.5%20201.5Q755%20262%20776%20343Q797%20423%20776%20502Q755%20584%20694%20644Z%22%2F%3E%3C%2Fsvg%3E")}
+.m04-watch-button .icon-jiazixuan::before,
+.m04-watch-button .icon-shanchuzixuan::before,
+.m04-market-head .icon-tiaozhuangengduo-juzhongduiqi::before,
+.bottom-hotspot-action .icon-tiaozhuangengduo-juzhongduiqi::before,
+#phone .icon-xiaoxi::before,
+.iconfont.icon-xiaoxi::before,
+#phone .icon-sousuo::before,
+.iconfont.icon-sousuo::before {
+  content:"";display:inline-block;vertical-align:middle;width:1em;height:1em;flex:none;
+  background-color:currentColor;-webkit-mask:var(--wh-glyph) center / contain no-repeat;
+  mask:var(--wh-glyph) center / contain no-repeat;pointer-events:none;
+}
+}
 </style>
 </head>
 <body>
@@ -10909,10 +10949,10 @@
 
                   <section class="gj-module tab-module">
                     <div class="main-tabs" role="tablist">
-                  <button type="button" class="main-tab is-active" data-tab="feed" aria-selected="true"><span class="main-tab-title">精选推荐</span><span class="main-tab-teaser" data-tab-teaser>新手稳健入门</span><i></i></button>
-                  <button type="button" class="main-tab" data-tab="theme" aria-selected="false"><span class="main-tab-title">热点机会</span><span class="main-tab-teaser" data-tab-teaser>机器人热度升</span><i></i></button>
-                  <button class="main-tab" data-tab="goal" hidden><span class="main-tab-title">理财规划</span><span class="main-tab-teaser" data-tab-teaser>假期闲钱方案</span><i></i></button>
-                  <button type="button" class="main-tab" data-tab="metric" aria-selected="false"><span class="main-tab-title">自主选基</span><span class="main-tab-teaser" data-tab-teaser>R2稳健筛选</span><i></i></button>
+                  <button type="button" class="main-tab is-active" data-tab="feed" aria-selected="true"><span class="main-tab-title">精选推荐</span><i></i></button>
+                  <button type="button" class="main-tab" data-tab="theme" aria-selected="false"><span class="main-tab-title">热点机会</span><i></i></button>
+                  <button class="main-tab" data-tab="goal" hidden><span class="main-tab-title">理财规划</span><i></i></button>
+                  <button type="button" class="main-tab" data-tab="metric" aria-selected="false"><span class="main-tab-title">自主选基</span><i></i></button>
                     </div>
 
                     <div class="tab-content is-active" data-panel="feed">
@@ -10954,7 +10994,7 @@
                       <span class="bottom-hotspot-item">创新药今日上涨 4.48%</span>
                     </span>
                   </span>
-                  <span class="bottom-hotspot-action">查看<i class="iconfont icon-shixinjiantou-you" aria-hidden="true"></i></span>
+                  <span class="bottom-hotspot-action">查看<i class="iconfont icon-tiaozhuangengduo-juzhongduiqi" aria-hidden="true"></i></span>
                 </span>
               </button>
 
@@ -13744,7 +13784,7 @@ const metricFilterState = {
             <div class="m04-fund-row" data-m04-fund="${escapeM04(fund.id)}" role="link" tabindex="0" aria-label="查看${escapeM04(fund.name)}详情">
               <div class="m04-fund-name-cell">
                 <span class="m04-fund-link"><strong>${escapeM04(fund.name)}</strong></span>
-                <button class="m04-watch-button${active ? " is-active" : ""}" type="button" data-m04-watch="${escapeM04(watchKey)}" aria-pressed="${active}" aria-label="${active ? "取消自选" : "加入自选"}" title="${active ? "取消自选" : "加入自选"}"><i class="iconfont ${active ? "icon-shanchuzixuan" : "icon-tianjia"}" aria-hidden="true"></i></button>
+                <button class="m04-watch-button${active ? " is-active" : ""}" type="button" data-m04-watch="${escapeM04(watchKey)}" aria-pressed="${active}" aria-label="${active ? "取消自选" : "加入自选"}" title="${active ? "取消自选" : "加入自选"}"><i class="iconfont ${active ? "icon-shanchuzixuan" : "icon-jiazixuan"}" aria-hidden="true"></i></button>
               </div>
               <div class="m04-fund-metric m04-fund-exposure"><strong>${m04Percent(fund.exposure)}</strong></div>
               <div class="m04-fund-metric m04-fund-return${m04FundDirection(result)}"><strong>${result}</strong></div>
@@ -13759,7 +13799,7 @@ const metricFilterState = {
           <div class="m04-market-head" role="link" tabindex="0" aria-label="查看${escapeM04(item.name)}板块详情">
             <span class="m04-rank">${m04Metric(item.rank)}</span>
             <div class="m04-sector"><strong>${escapeM04(item.name)}</strong></div>
-            <i class="m04-expand-icon iconfont icon-shixinjiantou-you" aria-hidden="true"></i>
+            <i class="m04-expand-icon iconfont icon-tiaozhuangengduo-juzhongduiqi" aria-hidden="true"></i>
             <div class="m04-market-metrics">
               <div class="m04-metric${m04FundDirection(item.day)}"><strong>${m04Metric(item.day)}</strong><span>今日涨幅</span></div>
               <div class="m04-metric"><strong>${m04Metric(item.period)}</strong><span>${item.periodLabel}</span></div>
@@ -13889,7 +13929,7 @@ const metricFilterState = {
             button.setAttribute("aria-pressed",String(active));
             button.title=active?"取消自选":"加入自选";
             button.setAttribute("aria-label",button.title);
-            button.querySelector("i").className="iconfont "+(active?"icon-shanchuzixuan":"icon-tianjia");
+            button.querySelector("i").className="iconfont "+(active?"icon-shanchuzixuan":"icon-jiazixuan");
           });
           showM04Toast(active?"已加入自选（模拟）":"已取消自选（模拟）");
           return;
@@ -14221,6 +14261,7 @@ const metricFilterState = {
 
     function restartTabTeaserRotation() {
       clearInterval(tabTeaserTimer);
+      if (!document.querySelector(".tab-module [data-tab-teaser]")) return;
       tabTeaserIndex = 0;
       updateTabTeasers(false);
       tabTeaserTimer = setInterval(() => {
