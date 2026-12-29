@@ -27,15 +27,15 @@
   },
   "productContext": {
     "pageRole": "理财首页热点机会业务区域",
-    "businessGoal": "帮助用户查看当前热点板块，并继续阅读板块解读、查看关联基金或通过底部热点提示定位板块",
-    "deliveryBoundary": "正式 Living Spec v8.7为业务事实源；V4.3为本轮评审呈现候选，原V4.2配对记录保留历史"
+    "businessGoal": "直接比较行情和关联基金，按需读解读或查看详情，从单条上涨提醒定位板块",
+    "deliveryBoundary": "WHV4-D058 / PROTO-CHG-018，正式 Living Spec v9.0，V4.4 本地模拟候选"
   },
   "pages": [
     {
       "pageKey": "wealth-home-v4-m04-hotspot-opportunity",
       "title": "理财首页／热点机会",
-      "path": "wealth-home-business-consensus-interactive-v4.3.html",
-      "route": "/wealth-home-business-consensus-interactive-v4.3.html?annotation-review=m04"
+      "path": "wealth-home-business-consensus-interactive-v4.4.html",
+      "route": "/wealth-home-business-consensus-interactive-v4.4.html?annotation-review=m04"
     }
   ],
   "annotations": [
@@ -50,7 +50,7 @@
         "sourceElementId": "M04-E001"
       },
       "title": "01 热点分类与列表入口",
-      "contentMarkdown": "### 页面功能介绍\n使用三个时间视角查看热点板块、解读和基金。\n\n### 核心内容\n市场主线／短期热点／近日大涨使用行情中心结果，App保持返回相对顺序，不重新计算或编号。\n\n### 业务流程\n进入热点机会 → 查看分类 → 展开板块 → 阅读解读或查看基金。\n\n### 主要操作\n首次进入默认市场主线；首次进入或主动切换分类仅展开第一张。自动刷新与详情返回按对应规则保留阅读状态。\n\n### 待确认\n业务要求已确认，数据字段和刷新协议待研发对接。完整规则见正式需求第4.1、5、6.3、8.2节。",
+      "contentMarkdown": "### 页面功能介绍\n进入热点机会后直接浏览各板块的行情、基金和解读。\n\n### 核心内容\n市场主线、短期热点、近日大涨使用行情中心的结果和顺序。App 不重排、不补名次。\n\n### 业务流程\n选择分类 → 查看行情、基金与解读 → 按需查看详情。\n\n### 主要操作\n首次进入选中市场主线。切换后每张卡片直接展示，刷新尽量保持阅读位置。空分类展示空状态，加载失败按是否有历史分别处理。\n\n### 待确认\n数据接入见第 8.2 节。分类、状态与刷新见第 4.1、5、6.3 节。",
       "annotationType": "P",
       "kind": "note",
       "dimension": "Page overview",
@@ -64,11 +64,11 @@
       "visible": true,
       "source": {
         "type": "living-spec",
-        "ref": "v8.7 第4～8章；2026-11-18已确认业务规则"
+        "ref": "v9.0 / WHV4-D058"
       },
       "evidence": [
-        "正式 Living Spec v8.7",
-        "V4.3 2026-11-18 同步修订（评审候选）"
+        "正式 Living Spec v9.0",
+        "V4.4 模块模拟候选"
       ],
       "dependencies": [
         "行情中心热点分类结果",
@@ -82,8 +82,16 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-18T11:23:44+08:00",
-      "order": 1
+      "updatedAt": "2026-12-29T21:53:31+08:00",
+      "order": 1,
+      "reviewRegion": {
+        "id": "m04-categories",
+        "title": "01 热点分类与列表入口",
+        "selector": "[data-ann=\"m04-scope-categories\"]",
+        "requirementAnchor": "m04-section-1",
+        "visibleLanding": true,
+        "visibleText": "市场主线"
+      }
     },
     {
       "id": "ANN-wealth-home-v4-m04-hotspot-opportunity-002",
@@ -96,7 +104,7 @@
         "sourceElementId": "M04-E002"
       },
       "title": "02 板块卡片、指标与板块解读",
-      "contentMarkdown": "### 业务含义\n名称和名次在首行，三项指标在下方；点卡片展开解读和基金。热度和量能显示两位小数；量能由行情中心提供最终值，App 不计算。\n\n### 缺失与刷新\n名称或唯一标识缺失时隐藏卡片；名次、涨幅、热度或量能缺失显示--，不当作0，不补算或重排。自动刷新保留已有展开状态和阅读位置；新增卡片收起，退出移除，分类变空显示空状态。\n\n### 板块解读\n直接展示数仓正文，默认两行，支持卡片内展开收起，不显示AI属性标签。无内容隐藏；失败有历史时保留并显示原更新时间。采集实际曝光和展开点击，不单独记录收起，不上传正文。完整要求见第4.2、4.3、5、6.3、7.2节。",
+      "contentMarkdown": "### 业务含义\n名次、名称、右箭头和三项指标都进入行情中心板块详情。基金和解读独立操作。返回按原板块恢复分类、位置和解读状态，跳转失败留在原处。\n\n### 缺失与刷新\n名称或标识缺失隐藏卡片，缺失数值显示 --。新增直接展示，退出移除，不因刷新跳顶。\n\n### 板块解读\n基金下方为无标题的浅蓝底星光解读，超过两行才可在末尾展开和收起。没有可用内容时隐藏，失败有历史时保留原文和更新时间。见第 4.2、4.3、5、6.3、7.2 节。",
       "annotationType": "DATA",
       "kind": "data",
       "dimension": "Data explanation",
@@ -111,11 +119,11 @@
       "visible": true,
       "source": {
         "type": "living-spec",
-        "ref": "v8.7 第4～8章；2026-11-18已确认业务规则"
+        "ref": "v9.0 / WHV4-D058"
       },
       "evidence": [
-        "正式 Living Spec v8.7",
-        "V4.3 2026-11-18 同步修订（评审候选）"
+        "正式 Living Spec v9.0",
+        "V4.4 模块模拟候选"
       ],
       "dependencies": [
         "行情中心最终分类与名次",
@@ -133,8 +141,26 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-18T11:23:44+08:00",
-      "order": 2
+      "updatedAt": "2026-12-29T21:53:31+08:00",
+      "order": 2,
+      "reviewRegion": {
+        "id": "m04-board",
+        "title": "02 板块卡片、指标与板块解读",
+        "selector": "[data-ann=\"m04-board-card-primary\"]",
+        "requirementAnchor": "m04-section-2",
+        "visibleLanding": true,
+        "visibleText": "今日涨幅",
+        "relatedAnchors": [
+          "m04-section-3"
+        ]
+      },
+      "nextActions": [
+        "行情中心现有板块详情"
+      ],
+      "navigationTarget": {
+        "type": "external-existing-app-page",
+        "description": "进入行情中心对应板块详情，返回时按原板块恢复分类、浏览位置和解读状态。"
+      }
     },
     {
       "id": "ANN-wealth-home-v4-m04-hotspot-opportunity-003",
@@ -142,12 +168,12 @@
       "pageKey": "wealth-home-v4-m04-hotspot-opportunity",
       "target": {
         "selector": "[data-ann=\"m04-related-funds\"]",
-        "fallbackText": "基金名称 板块持仓占比 近1年",
+        "fallbackText": "基金名称 板块持仓占比 近1年收益率",
         "strategy": "data",
         "sourceElementId": "M04-E003"
       },
       "title": "03 关联基金、详情与自选",
-      "contentMarkdown": "### 业务含义\n基金名单和顺序来自数仓。板块持仓占比以百分比保留两位小数，无值为--。近1年复用详情页同份额、同净值日的指标，两位小数；实际为零显示0.00%，无值或成立未满一年显示--。App不计算。\n\n### 操作与返回\n基金行非自选区域进入现有基金详情；自选独立，所有用户可加删且无需登录。返回时原板块仍在则恢复分类、位置和展开状态；已退出回原分类首屏并轻提示，不跳其他分类；分类无板块显示空状态。\n\n### 异常\n空列表显示“暂无关联基金”；失败显示“关联基金暂时无法获取”，保留行情和解读。完整规则见第4.4、5、8.2节。",
+      "contentMarkdown": "### 业务含义\n按数仓顺序取前两只，不足按实。板块持仓占比普通色无正号，近1年收益率正红负绿、实际为零显示 0.00%，未满一年显示 --。两列均为两位小数百分比，缺失显示 --。\n\n### 操作与返回\n点基金行进入现有基金详情。名称旁的灰色方框加号可免登录添加，已自选可取消。成功同步各处同一份额，失败保留原状态。返回按板块恢复位置和解读状态。\n\n### 异常\n空列表显示“暂无关联基金”，失败显示“关联基金暂时无法获取”。行情和可用解读保留。见第 4.2、4.4、5 节。",
       "annotationType": "R",
       "kind": "table",
       "dimension": "Table and list",
@@ -161,11 +187,11 @@
       "visible": true,
       "source": {
         "type": "living-spec",
-        "ref": "v8.7 第4～8章；2026-11-18已确认业务规则"
+        "ref": "v9.0 / WHV4-D058"
       },
       "evidence": [
-        "正式 Living Spec v8.7",
-        "V4.3 2026-11-18 同步修订（评审候选）"
+        "正式 Living Spec v9.0",
+        "V4.4 模块模拟候选"
       ],
       "nextActions": [
         "App 现有基金详情页",
@@ -188,8 +214,20 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-18T11:23:44+08:00",
-      "order": 3
+      "updatedAt": "2026-12-29T21:53:31+08:00",
+      "order": 3,
+      "reviewRegion": {
+        "id": "m04-funds",
+        "title": "03 关联基金、详情与自选",
+        "selector": "[data-ann=\"m04-related-funds\"]",
+        "requirementAnchor": "m04-section-4",
+        "visibleLanding": true,
+        "visibleText": "基金名称"
+      },
+      "navigationTarget": {
+        "type": "external-existing-app-page",
+        "description": "进入App 现有基金详情，返回时按原板块恢复分类、浏览位置和解读状态。"
+      }
     },
     {
       "id": "ANN-wealth-home-v4-m04-hotspot-opportunity-005",
@@ -202,7 +240,7 @@
         "sourceElementId": "M04-E005"
       },
       "title": "04 底部热点提示",
-      "contentMarkdown": "### 业务含义\n最多一条上涨提示，不轮播；仅板块名称与当日涨幅，保留热点及查看，不显示分类名。行情中心在三类板块中筛选当日涨幅≥2.00%，按唯一标识去重；当日涨幅降序、近5日涨幅降序、板块唯一代码升序取第一项。App只展示返回结果。\n\n### 点击与降级\n行情中心在板块实际所属分类按市场主线→短期热点→近日大涨确定点击目标。点击定位并展开目标；目标退出时回原分类首屏提示。名称、当日涨幅或定位信息缺失，或请求失败、无候选时整条隐藏，不保留旧提示。\n\n### 刷新\n交易时段每60秒刷新，回前台立即刷新；收盘后保留收盘结果并停止定时刷新。完整规则见第4.5、5、6.3节。",
+      "contentMarkdown": "### 业务含义\n最多一条上涨提示，不轮播；仅板块名称与当日涨幅，保留热点及查看，不显示分类名。行情中心在三类板块中筛选当日涨幅≥2.00%，按唯一标识去重；当日涨幅降序、近5日涨幅降序、板块唯一代码升序取第一项。App只展示返回结果。\n\n### 点击与降级\n行情中心在板块实际所属分类按市场主线→短期热点→近日大涨确定点击目标。点击后等待目标分类最新结果。成功且存在才定位高亮，确认退出才回指定分类首屏提示。分类失败有历史保留并标明上次成功时间，无历史显示加载失败，两者均不提示退出。名称、当日涨幅或定位信息缺失，或热点条自身请求失败、无候选时整条隐藏，不保留旧提示。\n\n### 刷新\n交易时段每60秒刷新，回前台立即刷新；收盘后保留收盘结果并停止定时刷新。完整规则见第4.5、5、6.3节。",
       "annotationType": "R",
       "kind": "flow",
       "dimension": "Bottom hotspot rule and navigation",
@@ -217,11 +255,11 @@
       "visible": true,
       "source": {
         "type": "living-spec",
-        "ref": "v8.7 第4～8章；2026-11-18已确认业务规则"
+        "ref": "v9.0 / WHV4-D058"
       },
       "evidence": [
-        "正式 Living Spec v8.7",
-        "V4.3 2026-11-18 同步修订（评审候选）"
+        "正式 Living Spec v9.0",
+        "V4.4 模块模拟候选"
       ],
       "nextActions": [
         "指定热点分类",
@@ -243,8 +281,16 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-18T11:23:44+08:00",
-      "order": 4
+      "updatedAt": "2026-12-29T21:53:31+08:00",
+      "order": 4,
+      "reviewRegion": {
+        "id": "m04-hotspot",
+        "title": "04 底部热点提示",
+        "selector": "[data-ann=\"m04-bottom-hotspot\"]",
+        "requirementAnchor": "m04-section-5",
+        "visibleLanding": true,
+        "visibleText": "热点"
+      }
     }
   ],
   "history": [
@@ -277,7 +323,20 @@
       "updatedAt": "2026-11-18T11:23:44+08:00",
       "updatedBy": "ai",
       "summary": "同步v8.7字段格式、缺失数据、刷新、详情返回与解读统计摘要；01～04身份及锚点保持，当前呈现候选V4.3。"
+    },
+    {
+      "version": 6,
+      "updatedAt": "2026-12-29T21:53:31+08:00",
+      "updatedBy": "ai",
+      "summary": "WHV4-D058 / PROTO-CHG-018，v9.0 同步 V4.4，保留原四个编号及标注 ID。"
     }
   ],
-  "workflowMode": "dual-track-annotation-edit"
+  "workflowMode": "dual-track-annotation-edit",
+  "reviewRequirementAnchors": [
+    "m04-section-1",
+    "m04-section-2",
+    "m04-section-3",
+    "m04-section-4",
+    "m04-section-5"
+  ]
 }

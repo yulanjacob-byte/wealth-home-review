@@ -796,17 +796,17 @@
 
           <details class="version-details" id="versionDetails">
             <summary>版本与来源详情<span>需要核对版本时展开</span></summary>
-            <p class="tool-version-note" style="color:var(--muted);font-size:12px;line-height:1.6;margin:0 0 14px">评审工具版本：v0.19。仅代表评审页面版本，不代表需求版本；各模块需求来源见下表。</p>
+            <p class="tool-version-note" style="color:var(--muted);font-size:12px;line-height:1.6;margin:0 0 14px">评审工具版本：v0.21。仅代表评审页面版本，不代表需求版本；各模块需求来源见下表。</p>
             <div class="version-table-wrap">
             <table>
               <thead><tr><th>模块</th><th>需求引用原型</th><th>模块候选原型</th><th>需求来源</th><th>当前状态</th></tr></thead>
               <tbody>
-                <tr><td>G01 全局页面框架</td><td>冻结 V4（需求初始基线）</td><td>2026.11.12 完整交互整合版</td><td>总控公共规则及来源说明；不新增独立业务事实源</td><td>框架已确认 · 完整原型已接入；模块差异已列明</td></tr>
+                <tr><td>G01 全局页面框架</td><td>冻结 V4（需求初始基线）</td><td>2026.12.29 完整交互整合版</td><td>总控公共规则及来源说明；不新增独立业务事实源</td><td>框架已确认 · 完整原型已接入；模块差异已列明</td></tr>
                 <tr><td>M01 顶部资产与账户服务区</td><td>冻结 V4（历史基线）</td><td>资产与账户服务聚焦示例 v0.1</td><td>公共需求 v0.6＋企微事件配置表</td><td>已接入；候选参数及真实页面验收待完成</td></tr>
                 <tr><td>M02-B 宫格区</td><td>宫格展示示例 v0.1</td><td>仅常用理财服务宫格已接入</td><td>宫格正式需求 v1.0</td><td>宫格规则已确认，阅读效果待评审；小宝服务区见独立条目</td></tr>
                 <tr><td>M02-A/C 小宝服务区</td><td>结构候选 v0.2</td><td>32 个状态只读评审</td><td>完整相关说明派生自 PRD v1.61</td><td>结构待评审；非最终 UI 或共享推荐实现验收</td></tr>
                 <tr><td>M03 精选推荐</td><td>正常列表线框稿 v0.1</td><td>中台线框稿 v0.11</td><td>卡片、运营、排序、首页更新与统计说明派生自 PRD v1.58</td><td>正常列表左右对照待确认；非完整状态验收</td></tr>
-                <tr data-module="M04"><td><strong>M04 热点机会</strong></td><td>冻结 V4</td><td><strong>V4.3 本期范围候选</strong></td><td><strong>v8.7</strong></td><td>字段、缺失数据、刷新与返回演示已同步；待评审</td></tr>
+                <tr data-module="M04"><td><strong>M04 热点机会</strong></td><td>冻结 V4</td><td><strong>V4.4 交互候选</strong></td><td><strong>v9.0</strong></td><td>行情跳转、关联基金、自选与刷新返回待评审</td></tr>
                 <tr><td>M06 自主选基</td><td>M06 v0.1</td><td>325个登记入口；只读评审映射</td><td>正式 Living Spec v1.6</td><td>已接入待复核；真实页面与数据联调待验收</td></tr>
                 <tr><td>M07 理财首页小宝语音球</td><td>冻结 V4（历史参考）</td><td>本期不做，后续完善</td><td>后续完善</td><td>不纳入本期需求评审与验收</td></tr>
               </tbody>
@@ -831,20 +831,20 @@
                 <button class="state-btn" type="button" data-preview-state="failed">加载失败</button>
                 <button class="state-btn" type="button" data-preview-state="hotspot-failed">热点条失败</button>
               </div>
-              <div class="m04-scenario-tools"><select id="m04Scenario" aria-label="更多评审场景"><option value="normal">更多评审场景</option><option value="missing-metrics">指标缺失</option><option value="missing-identity">板块信息缺失</option><option value="missing-hotspot">热点提示不完整</option><option value="refresh-preserve">刷新：保留阅读状态</option><option value="refresh-added">刷新：新增板块</option><option value="refresh-removed">刷新：板块退出</option><option value="refresh-empty">刷新：分类变空</option><option value="return-present">返回：原板块仍在</option><option value="return-removed">返回：原板块退出</option><option value="return-empty">返回：原分类变空</option></select><button id="m04ScenarioRun" class="state-btn" type="button" hidden>执行场景</button><small id="m04ScenarioHint" role="status"></small></div>
+              <div class="m04-scenario-tools"><select id="m04Scenario" aria-label="更多评审场景"><option value="normal">更多评审场景</option><option value="missing-metrics">指标缺失</option><option value="missing-identity">缺少名称或标识</option><option value="missing-hotspot">提示信息缺失</option><option value="refresh-preserve">刷新保留阅读位置</option><option value="refresh-added">刷新新增板块</option><option value="refresh-removed">刷新移除板块</option><option value="refresh-empty">刷新分类变空</option><option value="return-present">返回原板块</option><option value="return-removed">返回时板块退出</option><option value="return-empty">返回时分类变空</option><option value="refresh-ranked">刷新时排名变化</option><option value="return-ranked">返回时排名变化</option><option value="detail-failed">详情打开失败</option><option value="fund-states">基金数量、缺值和异常</option><option value="watch-failed">自选操作失败</option><option value="target-history">定位失败有历史</option><option value="target-failed">定位失败无历史</option><option value="target-removed">定位时板块已退出</option><option value="hotspot-empty">没有上涨候选</option><option value="market-closed">收盘后停止刷新</option></select><button id="m04ScenarioRun" class="state-btn" type="button" hidden>执行场景</button><small id="m04ScenarioHint" role="status"></small></div>
             </header>
 
             <div class="prototype-stage">
               <div class="phone-wrap">
                 <div class="phone-frame">
-                  <iframe id="m04Preview" data-src="../wealth-home-business-consensus-interactive-v4.3.html?review-center=m04&amp;review-state=normal&amp;review-ui=20261118-m04-v87-r2" title="热点机会模块聚焦高保真原型"></iframe>
+                  <iframe id="m04Preview" data-src="../wealth-home-business-consensus-interactive-v4.4.html?review-center=m04&amp;review-state=normal&amp;review-ui=20261229-d058-v90" title="热点机会模块聚焦高保真原型"></iframe>
                 </div>
               </div>
             </div>
           </section>
 
           <section class="requirements-pane has-detail-document" aria-label="热点机会完整需求说明">
-            <iframe class="requirements-detail-frame" id="requirementsDetailFrame" data-src="./m04-requirements-detail.html?v=20261118-v87" title="热点机会产品评审说明"></iframe>
+            <iframe class="requirements-detail-frame" id="requirementsDetailFrame" data-src="./m04-requirements-detail.html?v=20261229-d058-v90" title="热点机会产品评审说明"></iframe>
           </section>
         </div>
       </section>
@@ -866,10 +866,10 @@
         <div class="global-layout">
           <div class="global-preview">
             <div class="global-preview-head"><strong id="g01LoadStatus" role="status">完整首页 · 正在加载…</strong><button type="button" id="g01Reset">恢复首页</button></div>
-            <iframe id="g01Preview" title="理财首页最新完整交互原型" data-src="../wealth-home-interactive-ui-20261112.html?review-center=g01&amp;rev=20261114"></iframe>
+            <iframe id="g01Preview" title="理财首页最新完整交互原型" data-src="../wealth-home-interactive-ui-20261229.html?review-center=g01&amp;rev=20261229-d058"></iframe>
           </div>
           <article class="global-reading" aria-label="全局页面框架说明">
-            <div class="global-version">完整交互整合版 · 2026.11.12<br>框架已确认 · 各模块需求分别评审</div>
+            <div class="global-version">完整交互整合版 · 2026.12.29<br>框架已确认 · 各模块需求分别评审</div>
             <h2>首页整体框架</h2>
             <p>查看首页的整体布局、内容切换及进入二级页面后的返回表现。左侧采用已确认的新 UI 整合稿；没有新 UI 的部分继续沿用原交互原型。</p>
             <h3>页面结构与公共交互</h3>
@@ -891,7 +891,8 @@
               <li>资产展开、收起与隐藏金额。</li>
               <li>账户服务提醒 → 按月排列的账户服务时间线 → 返回。</li>
               <li>全部功能 → 分类查看、横滑和编辑常用服务 → 返回首页。</li>
-              <li>三个 Tab 切换、热点分类和基金自选、榜单查看与返回。</li>
+              <li>三个 Tab 切换、榜单查看与返回。</li>
+              <li>点底部热点条定位板块，查看行情、关联基金和解读。详情跳转与自选使用模拟数据。<button type="button" data-module="M04">查看热点机会需求</button></li>
             </ul>
             <div class="global-notice"><strong>整体演示与模块需求的差异</strong><p>本页用来评审首页框架，不代表所有卡片、投放规则与数据口径均已确认。示例金额、收益和场景组合不作为研发规则。</p></div>
             <ul>
@@ -1155,8 +1156,8 @@
       const refresh = state.startsWith("refresh-"), returning = state.startsWith("return-");
       m04ScenarioRun.hidden = !refresh && !returning;
       m04ScenarioRun.textContent = refresh ? "模拟刷新" : "模拟从详情返回";
-      m04ScenarioHint.textContent = refresh ? "先展开或收起卡片、滚动列表，再模拟刷新，观察阅读状态。" : returning ? "先点击一只基金，再模拟从详情返回；此处不制作 App 现有详情页。" : "";
-      const source = `../wealth-home-business-consensus-interactive-v4.3.html?review-center=m04&review-state=${state}&review-ui=20261118-m04-v87-r2`;
+      m04ScenarioHint.textContent = refresh ? "先滚动列表或展开解读，再模拟刷新，观察位置与内容。" : returning ? "先点击板块行情或基金行，再模拟返回，查看原分类与位置。" : state.startsWith("target-") ? "点击底部热点条，等待目标分类更新。" : state==="detail-failed" ? "分别点击行情区和基金行，查看失败反馈。" : state==="watch-failed" ? "尝试添加和取消自选，查看图标状态。" : state==="fund-states" ? "查看市场主线，再切换到短期热点。" : "";
+      const source = `../wealth-home-business-consensus-interactive-v4.4.html?review-center=m04&review-state=${state}&review-ui=20261229-d058-v90`;
       previewFrame.dataset.src = source;
       if (reload) previewFrame.src = source;
       const url = new URL(location.href); url.searchParams.set("m04-state", state); history.replaceState(null,"",url);
