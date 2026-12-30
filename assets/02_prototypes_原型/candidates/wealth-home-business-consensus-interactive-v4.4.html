@@ -15859,6 +15859,10 @@ const metricFilterState = {
         button.setAttribute("aria-disabled", String(!isCurrentModule));
       });
       applyM04ReviewState(reviewParams.get("review-state") || "normal");
+      // Only direct taps on the shared strip request the existing M04 landing behavior.
+      if (reviewCenterMode === "m04" && reviewParams.get("from") === "m06-hotspot" && m04ReviewState === "normal") {
+        requestAnimationFrame(jumpToBottomHotspot);
+      }
     }
     syncMainTabsStickyState();
   </script>

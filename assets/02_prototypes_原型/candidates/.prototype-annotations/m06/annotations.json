@@ -8,7 +8,9 @@
   "workflowMode": "review-center-readonly",
   "reviewRequirementAnchors": [
     "m06-flow",
+    "m06-ranking-tabs",
     "m06-rank-qdiiQuota",
+    "m06-detail-rules",
     "m06-sort",
     "m06-states",
     "m06-rank-institutionalFavor",
@@ -27,123 +29,123 @@
     "m06-rank-energyMaterialsTheme",
     "m06-rank-utilitiesTheme",
     "m06-rank-financePropertyTheme",
-    "m06-ranking-tabs",
     "m06-selector",
-    "m06-selector-confirm"
+    "m06-selector-confirm",
+    "m06-fund-detail"
   ],
   "pages": [
     {
       "pageKey": "wealth-home-m06-ranking",
       "title": "自主选基",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "?m06=1"
     },
     {
       "pageKey": "wealth-home-m06-ranking-qdiiQuota",
       "title": "QDII额度榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=qdiiQuota"
     },
     {
       "pageKey": "wealth-home-m06-ranking-institutionalFavor",
       "title": "机构青睐榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=institutionalFavor"
     },
     {
       "pageKey": "wealth-home-m06-ranking-indexEnhance",
       "title": "指增超额榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=indexEnhance"
     },
     {
       "pageKey": "wealth-home-m06-ranking-monthlyPositive",
       "title": "月月正收益榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=monthlyPositive"
     },
     {
       "pageKey": "wealth-home-m06-ranking-longRun",
       "title": "长跑业绩榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=longRun"
     },
     {
       "pageKey": "wealth-home-m06-ranking-quantPerformance",
       "title": "量化业绩榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=quantPerformance"
     },
     {
       "pageKey": "wealth-home-m06-ranking-highDividendIndex",
       "title": "高股息指数榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=highDividendIndex"
     },
     {
       "pageKey": "wealth-home-m06-ranking-themePioneer",
       "title": "主题先锋榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=themePioneer"
     },
     {
       "pageKey": "wealth-home-m06-ranking-broadMarketA",
       "title": "A股宽基榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=broadMarketA"
     },
     {
       "pageKey": "wealth-home-m06-ranking-techTheme",
       "title": "科技主题榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=techTheme"
     },
     {
       "pageKey": "wealth-home-m06-ranking-consumerTheme",
       "title": "消费主题榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=consumerTheme"
     },
     {
       "pageKey": "wealth-home-m06-ranking-newEnergyTheme",
       "title": "新能源主题榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=newEnergyTheme"
     },
     {
       "pageKey": "wealth-home-m06-ranking-advancedManufacturingTheme",
       "title": "高端制造主题榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=advancedManufacturingTheme"
     },
     {
       "pageKey": "wealth-home-m06-ranking-medicineTheme",
       "title": "医药主题榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=medicineTheme"
     },
     {
       "pageKey": "wealth-home-m06-ranking-energyMaterialsTheme",
       "title": "能源材料主题榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=energyMaterialsTheme"
     },
     {
       "pageKey": "wealth-home-m06-ranking-utilitiesTheme",
       "title": "公用事业主题榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=utilitiesTheme"
     },
     {
       "pageKey": "wealth-home-m06-ranking-financePropertyTheme",
       "title": "金融地产主题榜完整榜单",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "m06=1&m06Page=detail&m06Key=financePropertyTheme"
     },
     {
       "pageKey": "wealth-home-m06-ranking-selector",
-      "title": "全部榜单选择",
-      "path": "wealth-home-m06-ranking-candidate-v0.1-20261029.html",
+      "title": "管理榜单",
+      "path": "wealth-home-m06-ranking-candidate-v0.2-20261230.html",
       "route": "?m06=1&m06Picker=1"
     }
   ],
@@ -154,7 +156,7 @@
       "title": "自主选基入口",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n首页按榜单浏览并进入对应完整结果。\n### 核心内容\n榜单名称、规则与基金指标。\n### 业务流程\n浏览并核对榜单内容。\n### 主要操作\n查看规则和完整结果。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n首页选榜，点击标题右箭头查看完整榜单，点击基金整行查看对应份额详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -179,15 +181,15 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-019",
       "pageKey": "wealth-home-m06-ranking",
-      "title": "已选榜单导航与全部入口",
+      "title": "已选榜单导航与管理",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n点击顶部榜单名称，定位已选榜单；全部入口打开分组多选面板，默认显示前5榜。",
+      "contentMarkdown": "### 交互说明\n滑动或点击定位。点击管理更换所选榜单。按客户分别记忆待研发确认。",
       "visible": true,
       "order": 2,
       "target": {
@@ -197,10 +199,10 @@
       "reviewSectionId": "m06-ranking-tabs",
       "reviewRegion": {
         "id": "region-m06-home-ranking-tabs",
-        "title": "已选榜单导航与全部入口",
+        "title": "已选榜单导航与管理",
         "requirementAnchor": "m06-ranking-tabs",
         "visibleLanding": true,
-        "visibleText": "QDII额度榜"
+        "visibleText": "管理"
       },
       "source": {
         "type": "living-spec",
@@ -211,7 +213,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-002",
@@ -219,7 +221,7 @@
       "title": "QDII额度榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -244,7 +246,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-qdiiQuota-001",
@@ -252,7 +254,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -277,7 +279,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-qdiiQuota-002",
@@ -285,7 +287,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -293,24 +295,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-qdiiQuota",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-qdiiQuota-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-qdiiQuota",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-qdiiQuota"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-qdiiQuota-003",
@@ -318,7 +320,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -343,7 +345,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-qdiiQuota-004",
@@ -390,7 +392,7 @@
       "title": "机构青睐榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 4,
@@ -415,7 +417,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-institutionalFavor-001",
@@ -423,7 +425,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -448,7 +450,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-institutionalFavor-002",
@@ -456,7 +458,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -464,24 +466,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-institutionalFavor",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-institutionalFavor-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-institutionalFavor",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-institutionalFavor"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-institutionalFavor-003",
@@ -489,7 +491,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -514,7 +516,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-institutionalFavor-004",
@@ -561,7 +563,7 @@
       "title": "指增超额榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -586,7 +588,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-indexEnhance-001",
@@ -594,7 +596,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -619,7 +621,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-indexEnhance-002",
@@ -627,7 +629,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -635,24 +637,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-indexEnhance",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-indexEnhance-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-indexEnhance",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-indexEnhance"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-indexEnhance-003",
@@ -660,7 +662,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -685,7 +687,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-indexEnhance-004",
@@ -732,7 +734,7 @@
       "title": "月月正收益榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 6,
@@ -757,7 +759,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-monthlyPositive-001",
@@ -765,7 +767,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -790,7 +792,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-monthlyPositive-002",
@@ -798,7 +800,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -806,24 +808,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-monthlyPositive",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-monthlyPositive-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-monthlyPositive",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-monthlyPositive"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-monthlyPositive-003",
@@ -831,7 +833,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -856,7 +858,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-monthlyPositive-004",
@@ -903,7 +905,7 @@
       "title": "长跑业绩榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 7,
@@ -928,7 +930,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-longRun-001",
@@ -936,7 +938,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -961,7 +963,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-longRun-002",
@@ -969,7 +971,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -977,24 +979,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-longRun",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-longRun-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-longRun",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-longRun"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-longRun-003",
@@ -1002,7 +1004,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -1027,7 +1029,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-longRun-004",
@@ -1074,7 +1076,7 @@
       "title": "量化业绩榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 8,
@@ -1099,7 +1101,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-quantPerformance-001",
@@ -1107,7 +1109,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -1132,7 +1134,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-quantPerformance-002",
@@ -1140,7 +1142,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -1148,24 +1150,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-quantPerformance",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-quantPerformance-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-quantPerformance",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-quantPerformance"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-quantPerformance-003",
@@ -1173,7 +1175,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -1198,7 +1200,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-quantPerformance-004",
@@ -1245,7 +1247,7 @@
       "title": "高股息指数榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 9,
@@ -1270,7 +1272,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-highDividendIndex-001",
@@ -1278,7 +1280,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -1303,7 +1305,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-highDividendIndex-002",
@@ -1311,7 +1313,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -1319,24 +1321,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-highDividendIndex",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-highDividendIndex-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-highDividendIndex",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-highDividendIndex"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-highDividendIndex-003",
@@ -1344,7 +1346,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -1369,7 +1371,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-highDividendIndex-004",
@@ -1416,7 +1418,7 @@
       "title": "主题先锋榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 10,
@@ -1441,7 +1443,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-themePioneer-001",
@@ -1449,7 +1451,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -1474,7 +1476,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-themePioneer-002",
@@ -1482,7 +1484,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -1490,24 +1492,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-themePioneer",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-themePioneer-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-themePioneer",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-themePioneer"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-themePioneer-003",
@@ -1515,7 +1517,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -1540,7 +1542,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-themePioneer-004",
@@ -1587,7 +1589,7 @@
       "title": "A股宽基榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 11,
@@ -1612,7 +1614,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-broadMarketA-001",
@@ -1620,7 +1622,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -1645,7 +1647,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-broadMarketA-002",
@@ -1653,7 +1655,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -1661,24 +1663,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-broadMarketA",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-broadMarketA-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-broadMarketA",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-broadMarketA"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-broadMarketA-003",
@@ -1686,7 +1688,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -1711,7 +1713,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-broadMarketA-004",
@@ -1758,7 +1760,7 @@
       "title": "科技主题榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 12,
@@ -1783,7 +1785,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-techTheme-001",
@@ -1791,7 +1793,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -1816,7 +1818,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-techTheme-002",
@@ -1824,7 +1826,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -1832,24 +1834,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-techTheme",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-techTheme-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-techTheme",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-techTheme"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-techTheme-003",
@@ -1857,7 +1859,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -1882,7 +1884,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-techTheme-004",
@@ -1929,7 +1931,7 @@
       "title": "消费主题榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 13,
@@ -1954,7 +1956,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-consumerTheme-001",
@@ -1962,7 +1964,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -1987,7 +1989,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-consumerTheme-002",
@@ -1995,7 +1997,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -2003,24 +2005,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-consumerTheme",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-consumerTheme-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-consumerTheme",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-consumerTheme"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-consumerTheme-003",
@@ -2028,7 +2030,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -2053,7 +2055,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-consumerTheme-004",
@@ -2100,7 +2102,7 @@
       "title": "新能源主题榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 14,
@@ -2125,7 +2127,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-newEnergyTheme-001",
@@ -2133,7 +2135,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -2158,7 +2160,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-newEnergyTheme-002",
@@ -2166,7 +2168,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -2174,24 +2176,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-newEnergyTheme",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-newEnergyTheme-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-newEnergyTheme",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-newEnergyTheme"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-newEnergyTheme-003",
@@ -2199,7 +2201,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -2224,7 +2226,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-newEnergyTheme-004",
@@ -2271,7 +2273,7 @@
       "title": "高端制造主题榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 15,
@@ -2296,7 +2298,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-advancedManufacturingTheme-001",
@@ -2304,7 +2306,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -2329,7 +2331,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-advancedManufacturingTheme-002",
@@ -2337,7 +2339,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -2345,24 +2347,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-advancedManufacturingTheme",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-advancedManufacturingTheme-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-advancedManufacturingTheme",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-advancedManufacturingTheme"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-advancedManufacturingTheme-003",
@@ -2370,7 +2372,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -2395,7 +2397,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-advancedManufacturingTheme-004",
@@ -2442,7 +2444,7 @@
       "title": "医药主题榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 16,
@@ -2467,7 +2469,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-medicineTheme-001",
@@ -2475,7 +2477,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -2500,7 +2502,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-medicineTheme-002",
@@ -2508,7 +2510,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -2516,24 +2518,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-medicineTheme",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-medicineTheme-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-medicineTheme",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-medicineTheme"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-medicineTheme-003",
@@ -2541,7 +2543,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -2566,7 +2568,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-medicineTheme-004",
@@ -2613,7 +2615,7 @@
       "title": "能源材料主题榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 17,
@@ -2638,7 +2640,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-energyMaterialsTheme-001",
@@ -2646,7 +2648,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -2671,7 +2673,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-energyMaterialsTheme-002",
@@ -2679,7 +2681,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -2687,24 +2689,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-energyMaterialsTheme",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-energyMaterialsTheme-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-energyMaterialsTheme",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-energyMaterialsTheme"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-energyMaterialsTheme-003",
@@ -2712,7 +2714,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -2737,7 +2739,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-energyMaterialsTheme-004",
@@ -2784,7 +2786,7 @@
       "title": "公用事业主题榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 18,
@@ -2809,7 +2811,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-utilitiesTheme-001",
@@ -2817,7 +2819,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -2842,7 +2844,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-utilitiesTheme-002",
@@ -2850,7 +2852,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -2858,24 +2860,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-utilitiesTheme",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-utilitiesTheme-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-utilitiesTheme",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-utilitiesTheme"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-utilitiesTheme-003",
@@ -2883,7 +2885,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -2908,7 +2910,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-utilitiesTheme-004",
@@ -2955,7 +2957,7 @@
       "title": "金融地产主题榜卡片",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n展示本榜前5只及两个指标，可展开规则并查看完整榜单；不足5只按实际数量。\n### 数据日期\n显示数仓提供的本榜数据日期，格式为“数据日期：YYYY-MM-DD”；未提供时不显示，更新失败时保留原数据日期。",
+      "contentMarkdown": "### 交互说明\n最多5只，三列同屏。说明图标打开本榜规则，箭头进入完整榜单，基金行进入对应份额详情。仅首页有日期时展示原数据日期。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 19,
@@ -2980,7 +2982,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-01"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-financePropertyTheme-001",
@@ -2988,7 +2990,7 @@
       "title": "返回原榜单",
       "annotationType": "J",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n返回首页原榜单位置，保留首页滚动和规则展开；再次进入恢复默认顺序。",
+      "contentMarkdown": "### 交互说明\n恢复首页榜单及阅读位置。再次进入完整榜单从默认首条开始。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 1,
@@ -3013,7 +3015,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-financePropertyTheme-002",
@@ -3021,7 +3023,7 @@
       "title": "查看榜单规则",
       "annotationType": "P",
       "kind": "business",
-      "contentMarkdown": "### 页面功能介绍\n查看本榜完整基金列表，通过右上角“规则”查看入榜说明。\n### 核心内容\n基金列表和两个指标，点击右上角入口查看规则。\n### 业务流程\n浏览列表、查看规则、切换排序后返回。\n### 主要操作\n点击“规则”打开底部说明面板；关闭后保持列表位置和排序。\n### 待确认\n本页面无待确认的功能事项。",
+      "contentMarkdown": "### 交互说明\n打开与首页相同的居中弹窗，关闭后保持列表状态。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 2,
@@ -3029,24 +3031,24 @@
         "selector": "#subpageMore",
         "strategy": "id"
       },
-      "reviewSectionId": "m06-rank-financePropertyTheme",
+      "reviewSectionId": "m06-detail-rules",
       "reviewRegion": {
         "id": "region-m06-financePropertyTheme-rules",
         "title": "查看榜单规则",
-        "requirementAnchor": "m06-rank-financePropertyTheme",
+        "requirementAnchor": "m06-detail-rules",
         "visibleLanding": true,
         "visibleText": "规则"
       },
       "source": {
         "type": "living-spec",
-        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-rank-financePropertyTheme"
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
       },
       "review": {
         "required": true,
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-financePropertyTheme-003",
@@ -3054,7 +3056,7 @@
       "title": "完整结果与双指标排序",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n两个指标均可排序，作用于完整入榜集合；默认顺序与排序例外以正式需求为准。",
+      "contentMarkdown": "### 交互说明\n点击表头排序后回到首条，红色方向箭头与结果一致。表头固定。整行可进入基金详情。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 3,
@@ -3079,7 +3081,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-financePropertyTheme-004",
@@ -3123,10 +3125,10 @@
     {
       "id": "ANN-wealth-home-m06-ranking-selector-001",
       "pageKey": "wealth-home-m06-ranking-selector",
-      "title": "全部榜单分组选择",
+      "title": "管理榜单分组选择",
       "annotationType": "P",
       "kind": "interaction",
-      "contentMarkdown": "### 页面功能介绍\n从全部17榜中选择首页展示内容。\n### 核心内容\n特色、指数和主题分组。\n### 业务流程\n打开、选择、确定或取消。\n### 主要操作\n多选榜单。\n### 待确认\n真实页面验收待复核。",
+      "contentMarkdown": "### 交互说明\n特色6、指数2、主题9。可选1至17个。",
       "visible": true,
       "order": 1,
       "target": {
@@ -3136,7 +3138,7 @@
       "reviewSectionId": "m06-selector",
       "reviewRegion": {
         "id": "region-m06-selector-1",
-        "title": "全部榜单分组选择",
+        "title": "管理榜单分组选择",
         "requirementAnchor": "m06-selector",
         "visibleLanding": true,
         "visibleText": "特色榜单"
@@ -3150,7 +3152,7 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-selector-002",
@@ -3158,7 +3160,7 @@
       "title": "已选数量与确认",
       "annotationType": "A",
       "kind": "interaction",
-      "contentMarkdown": "### 交互规则\n至少选择1榜，确定后生效；关闭、遮罩和Escape取消本次修改。",
+      "contentMarkdown": "### 交互说明\n只记住已确认的选择。零选中时禁用，关闭取消。身份分别记忆待客户端研发确认。",
       "visible": true,
       "order": 2,
       "target": {
@@ -3182,15 +3184,15 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-10-29"
+      "updatedAt": "2026-12-30"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-qdiiQuota-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-qdiiQuota",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3201,10 +3203,10 @@
       "reviewSectionId": "m06-rank-qdiiQuota",
       "reviewRegion": {
         "id": "region-m06-qdiiQuota-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-qdiiQuota",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3215,17 +3217,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-qdiiQuota-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-institutionalFavor-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-institutionalFavor",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3236,10 +3238,10 @@
       "reviewSectionId": "m06-rank-institutionalFavor",
       "reviewRegion": {
         "id": "region-m06-institutionalFavor-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-institutionalFavor",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3250,17 +3252,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-institutionalFavor-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-indexEnhance-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-indexEnhance",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3271,10 +3273,10 @@
       "reviewSectionId": "m06-rank-indexEnhance",
       "reviewRegion": {
         "id": "region-m06-indexEnhance-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-indexEnhance",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3285,17 +3287,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-indexEnhance-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-monthlyPositive-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-monthlyPositive",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3306,10 +3308,10 @@
       "reviewSectionId": "m06-rank-monthlyPositive",
       "reviewRegion": {
         "id": "region-m06-monthlyPositive-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-monthlyPositive",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3320,17 +3322,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-monthlyPositive-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-longRun-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-longRun",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3341,10 +3343,10 @@
       "reviewSectionId": "m06-rank-longRun",
       "reviewRegion": {
         "id": "region-m06-longRun-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-longRun",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3355,17 +3357,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-longRun-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-quantPerformance-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-quantPerformance",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3376,10 +3378,10 @@
       "reviewSectionId": "m06-rank-quantPerformance",
       "reviewRegion": {
         "id": "region-m06-quantPerformance-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-quantPerformance",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3390,17 +3392,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-quantPerformance-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-highDividendIndex-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-highDividendIndex",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3411,10 +3413,10 @@
       "reviewSectionId": "m06-rank-highDividendIndex",
       "reviewRegion": {
         "id": "region-m06-highDividendIndex-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-highDividendIndex",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3425,17 +3427,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-highDividendIndex-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-themePioneer-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-themePioneer",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3446,10 +3448,10 @@
       "reviewSectionId": "m06-rank-themePioneer",
       "reviewRegion": {
         "id": "region-m06-themePioneer-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-themePioneer",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3460,17 +3462,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-themePioneer-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-broadMarketA-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-broadMarketA",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3481,10 +3483,10 @@
       "reviewSectionId": "m06-rank-broadMarketA",
       "reviewRegion": {
         "id": "region-m06-broadMarketA-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-broadMarketA",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3495,17 +3497,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-broadMarketA-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-techTheme-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-techTheme",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3516,10 +3518,10 @@
       "reviewSectionId": "m06-rank-techTheme",
       "reviewRegion": {
         "id": "region-m06-techTheme-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-techTheme",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3530,17 +3532,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-techTheme-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-consumerTheme-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-consumerTheme",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3551,10 +3553,10 @@
       "reviewSectionId": "m06-rank-consumerTheme",
       "reviewRegion": {
         "id": "region-m06-consumerTheme-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-consumerTheme",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3565,17 +3567,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-consumerTheme-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-newEnergyTheme-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-newEnergyTheme",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3586,10 +3588,10 @@
       "reviewSectionId": "m06-rank-newEnergyTheme",
       "reviewRegion": {
         "id": "region-m06-newEnergyTheme-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-newEnergyTheme",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3600,17 +3602,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-newEnergyTheme-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-advancedManufacturingTheme-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-advancedManufacturingTheme",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3621,10 +3623,10 @@
       "reviewSectionId": "m06-rank-advancedManufacturingTheme",
       "reviewRegion": {
         "id": "region-m06-advancedManufacturingTheme-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-advancedManufacturingTheme",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3635,17 +3637,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-advancedManufacturingTheme-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-medicineTheme-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-medicineTheme",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3656,10 +3658,10 @@
       "reviewSectionId": "m06-rank-medicineTheme",
       "reviewRegion": {
         "id": "region-m06-medicineTheme-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-medicineTheme",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3670,17 +3672,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-medicineTheme-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-energyMaterialsTheme-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-energyMaterialsTheme",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3691,10 +3693,10 @@
       "reviewSectionId": "m06-rank-energyMaterialsTheme",
       "reviewRegion": {
         "id": "region-m06-energyMaterialsTheme-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-energyMaterialsTheme",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3705,17 +3707,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-energyMaterialsTheme-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-utilitiesTheme-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-utilitiesTheme",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3726,10 +3728,10 @@
       "reviewSectionId": "m06-rank-utilitiesTheme",
       "reviewRegion": {
         "id": "region-m06-utilitiesTheme-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-utilitiesTheme",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3740,17 +3742,17 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-utilitiesTheme-rules",
       "displayWhenClosed": "hidden-until-open"
     },
     {
       "id": "ANN-wealth-home-m06-ranking-financePropertyTheme-rules-sheet",
       "pageKey": "wealth-home-m06-ranking-financePropertyTheme",
-      "title": "榜单规则说明面板",
+      "title": "榜单规则居中弹窗",
       "annotationType": "R",
       "kind": "business",
-      "contentMarkdown": "### 业务含义\n说明当前榜单的入榜条件和默认排序。\n### 交互规则\n长规则可以上下滚动；点击关闭、遮罩或按Escape返回，保留原列表位置、数据和排序。",
+      "contentMarkdown": "### 交互说明\n标题和确定按钮固定，长文上下滚动。关闭后原排序和位置不变。",
       "reviewNotesMarkdown": "",
       "visible": true,
       "order": 5,
@@ -3761,10 +3763,10 @@
       "reviewSectionId": "m06-rank-financePropertyTheme",
       "reviewRegion": {
         "id": "region-m06-financePropertyTheme-rules-sheet",
-        "title": "榜单规则说明面板",
+        "title": "榜单规则居中弹窗",
         "requirementAnchor": "m06-rank-financePropertyTheme",
         "visibleLanding": true,
-        "visibleText": "榜单规则"
+        "visibleText": "确定"
       },
       "source": {
         "type": "living-spec",
@@ -3775,19 +3777,615 @@
         "status": "pending"
       },
       "createdBy": "ai",
-      "updatedAt": "2026-11-02",
+      "updatedAt": "2026-12-30",
       "surfaceId": "surface-m06-financePropertyTheme-rules",
       "displayWhenClosed": "hidden-until-open"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-home-rules",
+      "pageKey": "wealth-home-m06-ranking",
+      "title": "本榜规则",
+      "annotationType": "R",
+      "kind": "business",
+      "contentMarkdown": "### 交互说明\n点击确定后保留首页阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 20,
+      "target": {
+        "selector": "#m06-rule-sheet .m06-rule-dialog",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-detail-rules",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-home-rules",
+        "visibleLanding": true,
+        "title": "本榜规则",
+        "requirementAnchor": "m06-detail-rules",
+        "visibleText": "确定"
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-detail-rules"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30",
+      "surfaceId": "surface-m06-home-rules",
+      "displayWhenClosed": "hidden-until-open"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-qdiiQuota-fund-action",
+      "pageKey": "wealth-home-m06-ranking-qdiiQuota",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-qdiiQuota-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-institutionalFavor-fund-action",
+      "pageKey": "wealth-home-m06-ranking-institutionalFavor",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-institutionalFavor-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-indexEnhance-fund-action",
+      "pageKey": "wealth-home-m06-ranking-indexEnhance",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-indexEnhance-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-monthlyPositive-fund-action",
+      "pageKey": "wealth-home-m06-ranking-monthlyPositive",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-monthlyPositive-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-longRun-fund-action",
+      "pageKey": "wealth-home-m06-ranking-longRun",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-longRun-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-quantPerformance-fund-action",
+      "pageKey": "wealth-home-m06-ranking-quantPerformance",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-quantPerformance-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-highDividendIndex-fund-action",
+      "pageKey": "wealth-home-m06-ranking-highDividendIndex",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-highDividendIndex-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-themePioneer-fund-action",
+      "pageKey": "wealth-home-m06-ranking-themePioneer",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-themePioneer-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-broadMarketA-fund-action",
+      "pageKey": "wealth-home-m06-ranking-broadMarketA",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-broadMarketA-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-techTheme-fund-action",
+      "pageKey": "wealth-home-m06-ranking-techTheme",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-techTheme-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-consumerTheme-fund-action",
+      "pageKey": "wealth-home-m06-ranking-consumerTheme",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-consumerTheme-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-newEnergyTheme-fund-action",
+      "pageKey": "wealth-home-m06-ranking-newEnergyTheme",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-newEnergyTheme-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-advancedManufacturingTheme-fund-action",
+      "pageKey": "wealth-home-m06-ranking-advancedManufacturingTheme",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-advancedManufacturingTheme-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-medicineTheme-fund-action",
+      "pageKey": "wealth-home-m06-ranking-medicineTheme",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-medicineTheme-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-energyMaterialsTheme-fund-action",
+      "pageKey": "wealth-home-m06-ranking-energyMaterialsTheme",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-energyMaterialsTheme-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-utilitiesTheme-fund-action",
+      "pageKey": "wealth-home-m06-ranking-utilitiesTheme",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-utilitiesTheme-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
+    },
+    {
+      "id": "ANN-wealth-home-m06-ranking-financePropertyTheme-fund-action",
+      "pageKey": "wealth-home-m06-ranking-financePropertyTheme",
+      "title": "进入对应份额详情",
+      "annotationType": "A",
+      "kind": "interaction",
+      "contentMarkdown": "### 交互说明\n整行点击。返回时保留原排序和阅读位置。",
+      "reviewNotesMarkdown": "",
+      "visible": true,
+      "order": 6,
+      "target": {
+        "selector": "#subpage.is-m06-ranking .m06-rank-table-row:first-of-type",
+        "strategy": "attribute"
+      },
+      "reviewSectionId": "m06-fund-detail",
+      "reviewRegion": {
+        "id": "region-ANN-wealth-home-m06-ranking-financePropertyTheme-fund-action",
+        "visibleLanding": true,
+        "title": "进入对应份额详情",
+        "requirementAnchor": "m06-fund-detail",
+        "visibleText": ""
+      },
+      "source": {
+        "type": "living-spec",
+        "ref": "03_product_docs_产品文档/02_modules_模块需求/WHV4-M06_榜单选基/wealth-home-m06-ranking-living-spec.md#m06-fund-detail"
+      },
+      "review": {
+        "required": true,
+        "status": "pending"
+      },
+      "createdBy": "ai",
+      "updatedAt": "2026-12-30"
     }
   ],
-  "mappingRevision": 8,
+  "mappingRevision": 9,
   "reviewStatus": "pending-real-page-review",
   "surfaces": [
     {
       "id": "surface-m06-qdiiQuota-rules",
       "pageKey": "wealth-home-m06-ranking-qdiiQuota",
-      "name": "qdiiQuota榜单规则",
-      "type": "sheet",
+      "name": "qdiiQuota榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3796,8 +4394,8 @@
     {
       "id": "surface-m06-institutionalFavor-rules",
       "pageKey": "wealth-home-m06-ranking-institutionalFavor",
-      "name": "institutionalFavor榜单规则",
-      "type": "sheet",
+      "name": "institutionalFavor榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3806,8 +4404,8 @@
     {
       "id": "surface-m06-indexEnhance-rules",
       "pageKey": "wealth-home-m06-ranking-indexEnhance",
-      "name": "indexEnhance榜单规则",
-      "type": "sheet",
+      "name": "indexEnhance榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3816,8 +4414,8 @@
     {
       "id": "surface-m06-monthlyPositive-rules",
       "pageKey": "wealth-home-m06-ranking-monthlyPositive",
-      "name": "monthlyPositive榜单规则",
-      "type": "sheet",
+      "name": "monthlyPositive榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3826,8 +4424,8 @@
     {
       "id": "surface-m06-longRun-rules",
       "pageKey": "wealth-home-m06-ranking-longRun",
-      "name": "longRun榜单规则",
-      "type": "sheet",
+      "name": "longRun榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3836,8 +4434,8 @@
     {
       "id": "surface-m06-quantPerformance-rules",
       "pageKey": "wealth-home-m06-ranking-quantPerformance",
-      "name": "quantPerformance榜单规则",
-      "type": "sheet",
+      "name": "quantPerformance榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3846,8 +4444,8 @@
     {
       "id": "surface-m06-highDividendIndex-rules",
       "pageKey": "wealth-home-m06-ranking-highDividendIndex",
-      "name": "highDividendIndex榜单规则",
-      "type": "sheet",
+      "name": "highDividendIndex榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3856,8 +4454,8 @@
     {
       "id": "surface-m06-themePioneer-rules",
       "pageKey": "wealth-home-m06-ranking-themePioneer",
-      "name": "themePioneer榜单规则",
-      "type": "sheet",
+      "name": "themePioneer榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3866,8 +4464,8 @@
     {
       "id": "surface-m06-broadMarketA-rules",
       "pageKey": "wealth-home-m06-ranking-broadMarketA",
-      "name": "broadMarketA榜单规则",
-      "type": "sheet",
+      "name": "broadMarketA榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3876,8 +4474,8 @@
     {
       "id": "surface-m06-techTheme-rules",
       "pageKey": "wealth-home-m06-ranking-techTheme",
-      "name": "techTheme榜单规则",
-      "type": "sheet",
+      "name": "techTheme榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3886,8 +4484,8 @@
     {
       "id": "surface-m06-consumerTheme-rules",
       "pageKey": "wealth-home-m06-ranking-consumerTheme",
-      "name": "consumerTheme榜单规则",
-      "type": "sheet",
+      "name": "consumerTheme榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3896,8 +4494,8 @@
     {
       "id": "surface-m06-newEnergyTheme-rules",
       "pageKey": "wealth-home-m06-ranking-newEnergyTheme",
-      "name": "newEnergyTheme榜单规则",
-      "type": "sheet",
+      "name": "newEnergyTheme榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3906,8 +4504,8 @@
     {
       "id": "surface-m06-advancedManufacturingTheme-rules",
       "pageKey": "wealth-home-m06-ranking-advancedManufacturingTheme",
-      "name": "advancedManufacturingTheme榜单规则",
-      "type": "sheet",
+      "name": "advancedManufacturingTheme榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3916,8 +4514,8 @@
     {
       "id": "surface-m06-medicineTheme-rules",
       "pageKey": "wealth-home-m06-ranking-medicineTheme",
-      "name": "medicineTheme榜单规则",
-      "type": "sheet",
+      "name": "medicineTheme榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3926,8 +4524,8 @@
     {
       "id": "surface-m06-energyMaterialsTheme-rules",
       "pageKey": "wealth-home-m06-ranking-energyMaterialsTheme",
-      "name": "energyMaterialsTheme榜单规则",
-      "type": "sheet",
+      "name": "energyMaterialsTheme榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3936,8 +4534,8 @@
     {
       "id": "surface-m06-utilitiesTheme-rules",
       "pageKey": "wealth-home-m06-ranking-utilitiesTheme",
-      "name": "utilitiesTheme榜单规则",
-      "type": "sheet",
+      "name": "utilitiesTheme榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
@@ -3946,12 +4544,22 @@
     {
       "id": "surface-m06-financePropertyTheme-rules",
       "pageKey": "wealth-home-m06-ranking-financePropertyTheme",
-      "name": "financePropertyTheme榜单规则",
-      "type": "sheet",
+      "name": "financePropertyTheme榜单规则弹窗",
+      "type": "dialog",
       "triggerSelector": "#subpageMore",
       "rootSelector": "#m06-rule-sheet",
       "openSelector": "#m06-rule-sheet:not([hidden])",
       "contentSelector": "[data-m06-rule-key=\"financePropertyTheme\"]"
+    },
+    {
+      "id": "surface-m06-home-rules",
+      "pageKey": "wealth-home-m06-ranking",
+      "name": "首页榜单规则",
+      "type": "dialog",
+      "triggerSelector": "[data-m06-rule-toggle]",
+      "rootSelector": "#m06-rule-sheet",
+      "openSelector": "#m06-rule-sheet:not([hidden])",
+      "contentSelector": ".m06-rule-body"
     }
   ]
 }
