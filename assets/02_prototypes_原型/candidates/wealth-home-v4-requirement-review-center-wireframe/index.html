@@ -429,31 +429,67 @@
       white-space: nowrap;
     }
 
-    .state-switch {
-      grid-column: 1 / -1;
-      justify-self: end;
-      display: flex;
-      align-items: center;
-      border: 1px solid var(--line-strong);
-      background: var(--panel);
+    /* M04 review controls. Keep the phone and the requirements frame independent. */
+    #m04View .pane-head { position: relative; z-index: 3; gap: 10px; }
+    #m04View .pane-head:not(:has(.annotation-link)) .pane-title { grid-column: 1/-1; }
+    #m04View .pane-title { min-width:0; }
+    #m04View .pane-title small { font: 12px/1.5 var(--sans); }
+    #m04View [hidden] { display: none !important; }
+    #m04View .scenario-bar { grid-column:1/-1; position:relative; min-width:0; }
+    #m04View .state-switch {
+      display:grid; grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.2fr);
+      background:var(--panel); border:1px solid var(--line-strong);
     }
-
-    .state-btn {
-      min-height: 30px;
-      padding: 5px 10px;
-      border: 0;
-      border-right: 1px solid var(--line);
-      background: transparent;
-      font-size: 11px;
-      cursor: pointer;
+    #m04View .state-switch button {
+      font: 500 12px/1.4 var(--sans); color:var(--ink); white-space:nowrap;
+      padding:6px 0; min-height:34px; border:0; border-right:1px solid var(--line);
+      cursor:pointer; background:transparent;
     }
-
-    .m04-scenario-tools { width:100%; display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
-    .m04-scenario-tools select { min-width:0; max-width:100%; font:inherit; font-size:12px; padding:5px; border:1px solid #ccc; background:#fff; }
-    .m04-scenario-tools small { flex-basis:100%; font-size:11px; color:#666; line-height:1.5; }
-    #m04ScenarioRun[hidden] { display:none; }
-    .state-btn:last-child { border-right: 0; }
-    .state-btn.is-active { color: #fff; background: var(--ink); }
+    #m04View .state-switch button:last-child {border-right:0;}
+    #m04View .state-switch button:hover {background:var(--canvas)}
+    #m04View .state-switch .is-active {color:var(--panel); background:var(--ink)}
+    #m04View .state-switch .is-active:hover {background:var(--ink)}
+    #m04More {display:flex; align-items:center; justify-content:center; gap:7px}
+    #m04More::after {content:""; width:6px; height:6px; margin-top:-3px; border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:rotate(45deg)}
+    #m04More[aria-expanded="true"]::after {transform:rotate(225deg); margin-top:3px}
+    #m04View .scenario-menu {
+      position:absolute; right:0; top:calc(100% + 5px); z-index:4;
+      width:min(100%,336px); max-height:var(--menu-room,54vh); overflow:auto;
+      display:grid; grid-template-columns: minmax(88px,32%) minmax(0,1fr);
+      background:var(--panel); border:1px solid var(--line-strong);
+      box-shadow:0 8px 24px rgba(20,20,20,.13); overscroll-behavior:contain;
+    }
+    #m04View .scenario-groups {padding:5px; background:var(--paper); border-right:1px solid var(--line)}
+    #m04View .scenario-options {padding:5px;}
+    #m04View .scenario-menu button {
+      font: 13px/1.4 var(--sans); cursor:pointer; text-align:left;
+      display:flex; width:100%; align-items:center; min-height:34px;
+      padding:7px 8px; border:0; background:none; color:var(--ink); gap:4px;
+    }
+    #m04View .scenario-groups button {justify-content:space-between; font-size:12px; white-space:nowrap;}
+    #m04View .scenario-groups button:last-child {margin-top:5px; border-top:1px solid var(--line); color:var(--muted)}
+    #m04View .scenario-menu button:hover {background:var(--canvas)}
+    #m04View .scenario-menu button[aria-selected="true"],
+    #m04View .scenario-menu button[aria-current="true"] {background:var(--blue-soft); color:var(--blue); font-weight:600}
+    #m04View .scenario-menu button[aria-selected="true"]::after {content:"›"; font:16px/1 var(--sans);}
+    #m04View .scenario-menu button[aria-current="true"]::after {content:"✓"; margin-left:auto;}
+    #m04View .scenario-bar button:focus-visible, #m04ScenarioRun:focus-visible {outline:2px solid var(--blue); outline-offset:-2px;}
+    #m04View .scenario-context {
+      grid-column:1/-1; display:flex; flex-wrap:wrap; align-items:center;
+      gap:5px 10px; font-size:12px; line-height:1.55; min-width:0;
+    }
+    #m04View .scenario-context > div {flex:1 1 185px}
+    #m04ScenarioName {font-weight:600}
+    #m04ScenarioHint {display:block; color:var(--muted)}
+    #m04ScenarioRun {border:1px solid var(--ink); color:white; background:var(--ink); padding:6px 9px; font:12px/1.4 var(--sans); cursor:pointer;}
+    #m04ScenarioRun:disabled {opacity:.5; cursor:wait;}
+    @media(max-width:1050px) {
+      #m04View .state-switch button {font-size:11px;}
+      #m04View .scenario-menu button {font-size:12px; padding-inline:5px;}
+      #m04View .pane-title strong {font-size:13px;}
+      #m04View .annotation-link {padding-inline:5px;}
+      #m04More {gap:4px;}
+    }
 
     .prototype-stage {
       min-height: 0;
@@ -641,7 +677,6 @@
       .requirements-pane:not(.has-detail-document) { grid-template-columns: 156px minmax(0, 1fr); }
       .module-grid { grid-template-columns: repeat(3, minmax(190px, 1fr)); }
       .pane-head { padding: 12px 14px; }
-      .state-btn { padding-inline: 8px; }
     }
 
     @media (max-width: 1050px) {
@@ -651,7 +686,6 @@
       .brand { padding-inline: 18px; }
       .side-foot { padding-inline: 18px; }
       .pane-title small { display: none; }
-      .state-btn { padding-inline: 6px; font-size: 10px; }
     }
     /* M03 resource navigation only; no substitute customer prototype or duplicated rules. */
     .nav-state.is-docs { background: var(--blue); }
@@ -796,7 +830,7 @@
 
           <details class="version-details" id="versionDetails">
             <summary>版本与来源详情<span>需要核对版本时展开</span></summary>
-            <p class="tool-version-note" style="color:var(--muted);font-size:12px;line-height:1.6;margin:0 0 14px">评审工具版本：v0.22。仅代表评审页面版本，不代表需求版本；各模块需求来源见下表。</p>
+            <p class="tool-version-note" style="color:var(--muted);font-size:12px;line-height:1.6;margin:0 0 14px">评审工具版本：v0.23。仅代表评审页面版本，不代表需求版本；各模块需求来源见下表。</p>
             <div class="version-table-wrap">
             <table>
               <thead><tr><th>模块</th><th>需求引用原型</th><th>模块候选原型</th><th>需求来源</th><th>当前状态</th></tr></thead>
@@ -821,17 +855,29 @@
           <section class="prototype-pane" aria-label="M04 原型区">
             <header class="pane-head">
               <div class="pane-title">
-                <strong>左侧｜热点机会原型与状态</strong>
-                <small>点击原型上的 01–04，可对应查看右侧需求 · 可切换正常与异常状态</small>
+                <strong>热点机会原型</strong>
+                <small>点击原型上的 01–04，查看右侧对应需求</small>
               </div>
 
-              <div class="state-switch" role="group" aria-label="预览状态">
-                <button class="state-btn is-active" type="button" data-preview-state="normal">正常</button>
-                <button class="state-btn" type="button" data-preview-state="empty">空分类</button>
-                <button class="state-btn" type="button" data-preview-state="failed">加载失败</button>
-                <button class="state-btn" type="button" data-preview-state="hotspot-failed">热点条失败</button>
+              <div class="scenario-bar" id="m04Scenario">
+                <div class="state-switch" role="group" aria-label="评审场景">
+                  <button type="button" class="state-btn" data-preview-state="normal">正常展示</button>
+                  <button type="button" class="state-btn" data-preview-state="empty">暂无数据</button>
+                  <button type="button" class="state-btn" data-preview-state="failed">加载失败</button>
+                  <button id="m04More" type="button" aria-expanded="false" aria-controls="m04Menu">更多场景</button>
+                </div>
+                <div id="m04Menu" class="scenario-menu" role="group" aria-label="更多评审场景" hidden>
+                  <div class="scenario-groups" role="tablist" aria-label="场景分类" aria-orientation="vertical"></div>
+                  <div class="scenario-options" role="tabpanel" id="m04Choices"></div>
+                </div>
               </div>
-              <div class="m04-scenario-tools"><select id="m04Scenario" aria-label="更多评审场景"><option value="normal">更多评审场景</option><option value="missing-metrics">指标缺失</option><option value="missing-identity">缺少名称或标识</option><option value="missing-hotspot">提示信息缺失</option><option value="refresh-preserve">刷新保留阅读位置</option><option value="refresh-added">刷新新增板块</option><option value="refresh-removed">刷新移除板块</option><option value="refresh-empty">刷新分类变空</option><option value="return-present">返回原板块</option><option value="return-removed">返回时板块退出</option><option value="return-empty">返回时分类变空</option><option value="refresh-ranked">刷新时排名变化</option><option value="return-ranked">返回时排名变化</option><option value="detail-failed">详情打开失败</option><option value="fund-states">基金数量、缺值和异常</option><option value="watch-failed">自选操作失败</option><option value="target-history">定位失败有历史</option><option value="target-failed">定位失败无历史</option><option value="target-removed">定位时板块已退出</option><option value="hotspot-empty">没有上涨候选</option><option value="market-closed">收盘后停止刷新</option></select><button id="m04ScenarioRun" class="state-btn" type="button" hidden>执行场景</button><small id="m04ScenarioHint" role="status"></small></div>
+              <div class="scenario-context" id="m04Context" hidden>
+                <div role="status" aria-live="polite" aria-atomic="true">
+                  <span id="m04ScenarioName"></span>
+                  <span id="m04ScenarioHint"></span>
+                </div>
+                <button type="button" id="m04ScenarioRun" hidden>模拟刷新</button>
+              </div>
             </header>
 
             <div class="prototype-stage">
@@ -1145,26 +1191,171 @@
       }
     });
 
-    const m04ScenarioSelect = document.getElementById("m04Scenario");
+    // Same state ids as the V4.4 preview. Group selection alone never reloads it.
+    const m04Groups = [
+      ["数据展示", [
+        ["missing-metrics", "指标缺失", "对比首张卡片里的缺失值和零收益。"],
+        ["fund-states", "关联基金不足或异常", "对比前 3 张卡片的基金数量，再切换到短期热点查看加载异常。"]
+      ]],
+      ["用户操作", [
+        ["watch-failed", "自选操作失败", "试着添加和取消自选，观察操作失败后的图标。"],
+        ["detail-failed", "详情打开失败", "分别点击板块行情和基金行，查看失败提示。"]
+      ]],
+      ["列表刷新", [
+        ["refresh-preserve", "保留阅读位置", "先展开解读或滚动列表，再模拟刷新。"],
+        ["refresh-added", "新增板块", "刷新后向下滚动，查看新增的板块卡片。"],
+        ["refresh-removed", "移除板块", "先向下滚动，再刷新并观察阅读位置。"],
+        ["refresh-ranked", "刷新后排名变化", "先展开首张卡片的解读，刷新后找到原板块。"]
+      ]],
+      ["详情返回", [
+        ["return-present", "返回原板块", "先点击板块行情或基金行，再模拟返回。"],
+        ["return-removed", "返回时板块已退出", "先点击首张卡片的行情或基金行，返回后查看提示。"],
+        ["return-ranked", "返回时排名变化", "先展开解读，再点击行情或基金行，返回后核对原板块。"]
+      ]],
+      ["热点定位", [
+        ["target-history", "定位失败，有历史数据", "点击底部热点条，查看历史数据及上次更新时间。"],
+        ["target-failed", "定位失败，无历史数据", "点击底部热点条，查看目标分类的加载失败状态。"],
+        ["target-removed", "目标板块已退出", "点击底部热点条，等待分类更新后查看板块退出提示。"]
+      ]],
+      ["补充测试", [
+        ["missing-identity", "板块名称或标识缺失", "查看市场主线中保留的板块及名次。"],
+        ["missing-hotspot", "热点提示信息不完整", "缺少定位信息时，页面底部隐藏热点条。"],
+        ["hotspot-failed", "热点条请求失败", "热点条隐藏，热点分类仍可浏览。"],
+        ["hotspot-empty", "没有符合条件的热点", "没有符合条件的上涨板块时，页面底部隐藏热点条。"],
+        ["market-closed", "收盘后停止刷新", "保留收盘行情及提示，停止定时刷新。"],
+        ["refresh-empty", "刷新后分类为空", "模拟刷新，查看当前分类从有数据变为空。"],
+        ["return-empty", "返回时分类为空", "先点击板块行情或基金行，返回后查看空分类。"]
+      ]]
+    ];
+    const m04Bar = document.getElementById("m04Scenario");
+    const m04Quick = [...m04Bar.querySelectorAll("[data-preview-state]")];
+    const m04More = document.getElementById("m04More");
+    const m04Menu = document.getElementById("m04Menu");
+    const m04Choices = document.getElementById("m04Choices");
+    const m04Context = document.getElementById("m04Context");
     const m04ScenarioRun = document.getElementById("m04ScenarioRun");
-    const m04ScenarioHint = document.getElementById("m04ScenarioHint");
-    const m04StateIds = ["normal","empty","failed","hotspot-failed",...Array.from(m04ScenarioSelect.options).map(option=>option.value)];
+    const m04Extras = new Map();
+    let m04Current = "normal";
+    const m04Tabs = m04Groups.map(([name, cases], index) => {
+      cases.forEach(([key, label, hint]) => m04Extras.set(key, {index, label, hint}));
+      const tab = document.createElement("button");
+      tab.type = "button";
+      tab.id = "m04Group" + index;
+      tab.textContent = name;
+      tab.setAttribute("role", "tab");
+      tab.setAttribute("aria-controls", "m04Choices");
+      tab.addEventListener("click", () => showM04Group(index));
+      m04Menu.querySelector('[role="tablist"]').append(tab);
+      return tab;
+    });
+
+    function showM04Group(index) {
+      m04Tabs.forEach((tab, i) => {
+        tab.setAttribute("aria-selected", String(i === index));
+        tab.tabIndex = i === index ? 0 : -1;
+      });
+      m04Choices.setAttribute("aria-labelledby", m04Tabs[index].id);
+      m04Choices.replaceChildren(...m04Groups[index][1].map(([id, label]) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = label;
+        button.dataset.scenario = id;
+        button.setAttribute("aria-current", String(id === m04Current));
+        button.addEventListener("click", () => {
+          closeM04Menu(true);
+          chooseM04Scenario(id);
+        });
+        return button;
+      }));
+    }
+    function sizeM04Menu() {
+      if (m04Menu.hidden) return;
+      const room = m04Bar.closest(".prototype-pane").getBoundingClientRect().bottom - m04Bar.getBoundingClientRect().bottom;
+      m04Menu.style.setProperty("--menu-room", Math.max(80, Math.floor(room - 12)) + "px");
+    }
+    function closeM04Menu(restoreFocus = false) {
+      m04Menu.hidden = true;
+      m04More.setAttribute("aria-expanded", "false");
+      if (restoreFocus) m04More.focus({preventScroll:true});
+    }
+    m04More.addEventListener("click", () => {
+      if (!m04Menu.hidden) return closeM04Menu(true);
+      const index = m04Extras.get(m04Current)?.index ?? 0;
+      showM04Group(index);
+      m04Menu.hidden = false;
+      m04More.setAttribute("aria-expanded", "true");
+      sizeM04Menu();
+      m04Menu.scrollTop = 0;
+      m04Tabs[index].focus();
+    });
+    m04Bar.addEventListener("keydown", event => {
+      if (m04Menu.hidden) return;
+      if (event.key === "Escape") {
+        event.preventDefault();
+        closeM04Menu(true);
+        return;
+      }
+      const group = m04Tabs.indexOf(event.target);
+      const items = group >= 0 ? m04Tabs : [...m04Choices.children];
+      const i = items.indexOf(event.target);
+      if (i < 0) return;
+      const count = items.length;
+      const idx = {ArrowDown:(i+1)%count, ArrowUp:(i+count-1)%count, Home:0, End:count-1}[event.key];
+      if (idx !== undefined) {
+        event.preventDefault();
+        if (group >= 0) showM04Group(idx);
+        items[idx].focus();
+      } else if (event.key === "ArrowRight" && group >= 0) {
+        event.preventDefault();
+        m04Choices.firstElementChild.focus();
+      } else if (event.key === "ArrowLeft" && group < 0) {
+        event.preventDefault();
+        m04Tabs.find(btn => btn.tabIndex === 0).focus();
+      }
+    });
+    function dismissM04(event) {
+      if (!m04Menu.hidden && !m04Bar.contains(event.target)) closeM04Menu();
+    }
+    document.addEventListener("pointerdown", dismissM04);
+    document.addEventListener("focusin", dismissM04);
+    window.addEventListener("blur", () => closeM04Menu());
+    window.addEventListener("hashchange", () => closeM04Menu());
+    window.addEventListener("resize", sizeM04Menu);
+
     function chooseM04Scenario(state, reload = true) {
-      if (!m04StateIds.includes(state)) state = "normal";
-      document.querySelectorAll("[data-preview-state]").forEach(button => button.classList.toggle("is-active", button.dataset.previewState === state));
-      m04ScenarioSelect.value = Array.from(m04ScenarioSelect.options).some(option=>option.value === state) ? state : "normal";
-      const refresh = state.startsWith("refresh-"), returning = state.startsWith("return-");
-      m04ScenarioRun.hidden = !refresh && !returning;
+      const item = m04Extras.get(state);
+      if (!item && !m04Quick.some(btn => btn.dataset.previewState === state)) state = "normal";
+      m04Current = state;
+      for (const button of m04Quick) {
+        const active = button.dataset.previewState === state;
+        button.classList.toggle("is-active", active);
+        button.setAttribute("aria-pressed", String(active));
+      }
+      m04More.classList.toggle("is-active", Boolean(item));
+      m04Context.hidden = !item;
+      document.getElementById("m04ScenarioName").textContent = item?.label || "";
+      document.getElementById("m04ScenarioHint").textContent = item?.hint || "";
+      const refresh = state.startsWith("refresh-");
+      m04ScenarioRun.hidden = !refresh && !state.startsWith("return-");
+      m04ScenarioRun.disabled = true;
       m04ScenarioRun.textContent = refresh ? "模拟刷新" : "模拟从详情返回";
-      m04ScenarioHint.textContent = refresh ? "先滚动列表或展开解读，再模拟刷新，观察位置与内容。" : returning ? "先点击板块行情或基金行，再模拟返回，查看原分类与位置。" : state.startsWith("target-") ? "点击底部热点条，等待目标分类更新。" : state==="detail-failed" ? "分别点击行情区和基金行，查看失败反馈。" : state==="watch-failed" ? "尝试添加和取消自选，查看图标状态。" : state==="fund-states" ? "查看市场主线，再切换到短期热点。" : "";
       const source = `../wealth-home-business-consensus-interactive-v4.4.html?review-center=m04&review-state=${state}&review-ui=20261229-d059-r1`;
       previewFrame.dataset.src = source;
       if (reload) previewFrame.src = source;
-      const url = new URL(location.href); url.searchParams.set("m04-state", state); history.replaceState(null,"",url);
+      const url = new URL(location.href);
+      if (reload || url.searchParams.has("m04-state")) {
+        url.searchParams.set("m04-state", state);
+        history.replaceState(null, "", url);
+      }
     }
-    document.querySelectorAll("[data-preview-state]").forEach(button => button.addEventListener("click",()=>chooseM04Scenario(button.dataset.previewState)));
-    m04ScenarioSelect.addEventListener("change",()=>chooseM04Scenario(m04ScenarioSelect.value));
-    m04ScenarioRun.addEventListener("click",()=>previewFrame.contentWindow?.postMessage({type:"wealth-m04:run-scenario"},"*"));
+    previewFrame.addEventListener("load", () => {
+      if (previewFrame.getAttribute("src") === previewFrame.dataset.src) m04ScenarioRun.disabled = false;
+    });
+    m04Quick.forEach(button => button.addEventListener("click", () => {
+      closeM04Menu();
+      chooseM04Scenario(button.dataset.previewState);
+    }));
+    m04ScenarioRun.addEventListener("click", () => previewFrame.contentWindow?.postMessage({type:"wealth-m04:run-scenario"},"*"));
     chooseM04Scenario(new URLSearchParams(location.search).get("m04-state") || "normal", false);
 
     window.addEventListener("hashchange", () => activateModule(location.hash.slice(1) || "overview", false));
